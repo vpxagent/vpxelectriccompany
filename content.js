@@ -152,7 +152,7 @@ window.ORS_I18N = {
   /* -------------------------------- TÜRKÇE -------------------------------- */
   tr: {
     langName: "TR",
-    meta: { title: "ORS Company — Elektrik ekipmanları ve otomasyon" },
+    meta: { title: "ORS Company — Elektrik Ekipmanları ve Otomasyon" },
     nav: { services: "Hizmetler", products: "Ürünler", projects: "Projeler", brands: "Markalar", about: "Hakkımızda", contact: "İletişim" },
     common: { quote: "Teklif alın", write: "Bize yazın", more: "Detaylı", photos: "fotoğraf" },
     hero: {
